@@ -191,6 +191,8 @@ zh: {
 
   "footer.tag": "外国人商务休息室 · 同声传译 · 存酒服务",
   "footer.credit": "企划 · 制作 金相顺 · IroKAI Lab",
+  "footer.maker": "企划 김상순",
+  "footer.contact": "咨询",
   "footer.rights": "© 2026 IroKAI Lab · 示例页面",
   "footer.photo": "照片来源 · Unsplash 免费授权 — 摄影师信息见 README.md / images/credits.json",
   "footer.lang": "语言",

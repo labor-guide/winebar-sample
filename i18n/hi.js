@@ -191,6 +191,8 @@ hi: {
 
   "footer.tag": "अंतरराष्ट्रीय बिज़नेस लाउंज · लाइव दुभाषिया · बॉटल कीप",
   "footer.credit": "कल्पना · निर्माण: संगसून किम · IroKAI Lab",
+  "footer.maker": "योजना: 김상순",
+  "footer.contact": "संपर्क",
   "footer.rights": "© 2026 IroKAI Lab · नमूना पेज",
   "footer.photo": "तस्वीर स्रोत · Unsplash मुफ़्त लाइसेंस — फ़ोटोग्राफ़र की जानकारी README.md / images/credits.json में",
   "footer.lang": "भाषा",

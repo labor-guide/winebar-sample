@@ -191,6 +191,8 @@ tr: {
 
   "footer.tag": "Uluslararası İş Lounge'ı · Canlı Tercüme · Bottle Keep",
   "footer.credit": "Tasarım ve yapım: Sangsoon Kim · IroKAI Lab",
+  "footer.maker": "Planlama: 김상순",
+  "footer.contact": "İletişim",
   "footer.rights": "© 2026 IroKAI Lab · Örnek sayfa",
   "footer.photo": "Fotoğraf kaynağı · Unsplash ücretsiz lisansı — fotoğrafçı bilgileri README.md / images/credits.json içinde",
   "footer.lang": "Dil",

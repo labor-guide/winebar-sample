@@ -191,6 +191,8 @@ fr: {
 
   "footer.tag": "Lounge d'affaires international · Interprétation simultanée · Bottle Keep",
   "footer.credit": "Conception et réalisation : Sangsoon Kim · IroKAI Lab",
+  "footer.maker": "Conception : 김상순",
+  "footer.contact": "Contact",
   "footer.rights": "© 2026 IroKAI Lab · Page d'exemple",
   "footer.photo": "Crédits photo · Licence Unsplash — détails des photographes dans README.md / images/credits.json",
   "footer.lang": "Langue",

@@ -352,6 +352,19 @@ section[id],main[id]{scroll-margin-top:118px}
 .foot-photo{flex:1;min-width:220px;text-align:center}
 .to-top{padding:7px 14px;border:1px solid var(--line-soft);border-radius:999px;font-size:.76rem;color:var(--cream-dim)}
 .to-top:hover{border-color:var(--line);color:var(--gold-2)}
+.foot-maker-row{display:flex;justify-content:space-between;align-items:center;gap:6px 18px;flex-wrap:wrap;padding-top:10px}
+.foot-copy{font-size:11px;line-height:1.5;letter-spacing:.01em;color:rgba(166,147,127,.5)}
+.foot-maker{font-size:11.5px;line-height:1.5;letter-spacing:.02em;color:rgba(166,147,127,.6);margin-inline-start:auto}
+.foot-maker a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.foot-maker a:hover{color:var(--gold-2)}
+html[lang="ar"] .foot-maker,html[lang="ar"] .foot-copy{letter-spacing:0}
+
+/* ---------- copy protection (사진 저장 억제) ---------- */
+img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.img-shield-host{position:relative}
+.img-shield{position:absolute;inset:0;z-index:1;background:transparent;pointer-events:auto}
+.img-wm{position:absolute;top:7px;right:8px;font-style:normal;font-family:var(--sans);font-size:10px;line-height:1.2;letter-spacing:.04em;font-weight:500;color:rgba(245,237,223,.32);text-shadow:0 1px 2px rgba(0,0,0,.5);white-space:nowrap;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+html[lang="ar"] .img-wm{letter-spacing:0}
 
 /* ---------- floating interpreter ---------- */
 .interp-fab{
@@ -482,9 +495,11 @@ html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="ko"] p,html[
   .visit-info{grid-template-columns:1fr}
   .vp-2{margin-top:26px}
   .visit-cta .btn,.visit-cta .map-ph{width:100%;justify-content:center}
-  .site-footer{padding:54px 0 22px}
+  .site-footer{padding:54px 0 78px}
   .footer-bottom{flex-direction:column;text-align:center;gap:12px}
   .foot-photo{text-align:center}
+  .foot-maker-row{justify-content:center;text-align:center;padding-top:6px}
+  .foot-maker{margin-inline-start:0}
   .interp-fab{bottom:14px;inset-inline-end:14px;padding:11px 16px;font-size:.8rem}
   .lb-nav{width:38px;height:38px;font-size:1.4rem}
   .lb-prev{left:8px}

@@ -191,6 +191,8 @@ ja: {
 
   "footer.tag": "外国人ビジネスラウンジ · 同時通訳 · ボトルキープ",
   "footer.credit": "企画・制作 キム・サンスン · IroKAI Lab",
+  "footer.maker": "企画 김상순",
+  "footer.contact": "お問い合わせ",
   "footer.rights": "© 2026 IroKAI Lab · サンプルページ",
   "footer.photo": "写真出典 · Unsplash 無料ライセンス — 撮影者情報は README.md / images/credits.json",
   "footer.lang": "言語",

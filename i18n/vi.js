@@ -191,6 +191,8 @@ vi: {
 
   "footer.tag": "Lounge doanh nghiệp quốc tế · Phiên dịch đồng thời · Gửi rượu",
   "footer.credit": "Lên ý tưởng & sản xuất: Kim Sangsoon · IroKAI Lab",
+  "footer.maker": "Kế hoạch: 김상순",
+  "footer.contact": "Liên hệ",
   "footer.rights": "© 2026 IroKAI Lab · Trang mẫu",
   "footer.photo": "Nguồn ảnh · Unsplash License — thông tin nhiếp ảnh gia trong README.md / images/credits.json",
   "footer.lang": "Ngôn ngữ",

@@ -191,6 +191,8 @@ en: {
 
   "footer.tag": "International Business Lounge · Live Interpreting · Bottle Keep",
   "footer.credit": "Planned & produced by Sangsoon Kim · IroKAI Lab",
+  "footer.maker": "Planned by 김상순",
+  "footer.contact": "Contact",
   "footer.rights": "© 2026 IroKAI Lab · Sample page",
   "footer.photo": "Photo credit · Unsplash License — photographer details in README.md / images/credits.json",
   "footer.lang": "Language",

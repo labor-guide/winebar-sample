@@ -191,6 +191,8 @@ de: {
 
   "footer.tag": "Internationale Business-Lounge · Live-Dolmetschen · Bottle Keep",
   "footer.credit": "Konzept & Umsetzung: Sangsoon Kim · IroKAI Lab",
+  "footer.maker": "Planung: 김상순",
+  "footer.contact": "Kontakt",
   "footer.rights": "© 2026 IroKAI Lab · Muster-Webseite",
   "footer.photo": "Bildnachweis · Unsplash-Lizenz — Fotografenangaben in README.md / images/credits.json",
   "footer.lang": "Sprache",

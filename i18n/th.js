@@ -191,6 +191,8 @@ th: {
 
   "footer.tag": "เลานจ์ธุรกิจสำหรับชาวต่างชาติ · ล่ามพร้อมกัน · ฝากเหล้า",
   "footer.credit": "วางแผนและผลิตโดย คิม ซังซุน · IroKAI Lab",
+  "footer.maker": "วางแผนโดย 김상순",
+  "footer.contact": "ติดต่อ",
   "footer.rights": "© 2026 IroKAI Lab · หน้าตัวอย่าง",
   "footer.photo": "ที่มาของภาพ · Unsplash License — ข้อมูลช่างภาพใน README.md / images/credits.json",
   "footer.lang": "ภาษา",

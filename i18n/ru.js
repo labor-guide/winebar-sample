@@ -191,6 +191,8 @@ ru: {
 
   "footer.tag": "Международная деловая лаунж-зона · Синхронный перевод · Bottle Keep",
   "footer.credit": "Концепция и исполнение: Ким Сансун · IroKAI Lab",
+  "footer.maker": "Планирование: 김상순",
+  "footer.contact": "Контакты",
   "footer.rights": "© 2026 IroKAI Lab · Пример страницы",
   "footer.photo": "Фото: лицензия Unsplash — сведения о фотографах в README.md / images/credits.json",
   "footer.lang": "Язык",

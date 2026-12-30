@@ -191,6 +191,8 @@ ko: {
 
   "footer.tag": "외국인 비즈니스 라운지 · 동시통역 · 보틀 키프",
   "footer.credit": "기획 · 제작 김상순 · 이로운 코리아 AI (IroKAI Lab)",
+  "footer.maker": "기획자 김상순",
+  "footer.contact": "문의",
   "footer.rights": "© 2026 IroKAI Lab · 샘플 페이지",
   "footer.photo": "사진 출처 · Unsplash 무료 라이선스 — 사진가 정보는 README.md / images/credits.json",
   "footer.lang": "언어",

@@ -191,6 +191,8 @@ tl: {
 
   "footer.tag": "International Business Lounge · Live Interpreting · Bottle Keep",
   "footer.credit": "Binalak at ginawa ni Sangsoon Kim · IroKAI Lab",
+  "footer.maker": "Binalak ni 김상순",
+  "footer.contact": "Ugnayan",
   "footer.rights": "© 2026 IroKAI Lab · Sample page",
   "footer.photo": "Pinagmulan ng larawan · Unsplash License — impormasyon ng photographer sa README.md / images/credits.json",
   "footer.lang": "Wika",

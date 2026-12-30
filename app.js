@@ -191,6 +191,35 @@
   }
   function stepLightbox(dir) { openLightbox(lbIdx + dir); }
 
+  /* ---------------- copy protection (사진 저장 억제) ---------------- */
+  function initCopyProtection() {
+    var WM = '샘플 · 기획자 김상순';
+    $$('img').forEach(function (img) {
+      img.setAttribute('draggable', 'false');
+      var host = img.parentElement;
+      if (!host) return;
+      if (host.querySelector(':scope > .img-shield')) return;
+      var cs = window.getComputedStyle(host);
+      if (cs.position === 'static') host.classList.add('img-shield-host');
+      var sh = document.createElement('span');
+      sh.className = 'img-shield';
+      sh.setAttribute('aria-hidden', 'true');
+      var wm = document.createElement('i');
+      wm.className = 'img-wm';
+      wm.textContent = WM;
+      sh.appendChild(wm);
+      host.appendChild(sh);
+    });
+    document.addEventListener('contextmenu', function (e) {
+      var t = e.target;
+      if (t && t.closest && t.closest('img, .img-shield')) e.preventDefault();
+    });
+    document.addEventListener('dragstart', function (e) {
+      var t = e.target;
+      if (t && (t.tagName === 'IMG' || (t.closest && t.closest('.img-shield')))) e.preventDefault();
+    });
+  }
+
   /* ---------------- init ---------------- */
   function init() {
     GAL = $$('.g-item');
@@ -300,6 +329,8 @@
     // 맨 위로
     var top = $('#toTop');
     if (top) top.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+    initCopyProtection();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

@@ -191,6 +191,8 @@ ar: {
 
   "footer.tag": "صالة أعمال للضيوف الدوليين · ترجمة فورية · حفظ الزجاجات",
   "footer.credit": "تخطيط وإنتاج: كيم سانغسون · IroKAI Lab",
+  "footer.maker": "تخطيط 김상순",
+  "footer.contact": "للتواصل",
   "footer.rights": "© 2026 IroKAI Lab · صفحة نموذجية",
   "footer.photo": "مصدر الصور · رخصة Unsplash المجانية — معلومات المصورين في README.md / images/credits.json",
   "footer.lang": "اللغة",

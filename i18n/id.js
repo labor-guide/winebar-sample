@@ -191,6 +191,8 @@ id: {
 
   "footer.tag": "Lounge Bisnis Internasional · Interpretasi Langsung · Simpan Botol",
   "footer.credit": "Direncanakan & diproduksi oleh Sangsoon Kim · IroKAI Lab",
+  "footer.maker": "Direncanakan oleh 김상순",
+  "footer.contact": "Kontak",
   "footer.rights": "© 2026 IroKAI Lab · Halaman sampel",
   "footer.photo": "Sumber foto · Unsplash License — data fotografer di README.md / images/credits.json",
   "footer.lang": "Bahasa",

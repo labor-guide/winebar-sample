@@ -191,6 +191,8 @@ es: {
 
   "footer.tag": "Lounge de negocios internacional · Interpretación simultánea · Custodia de botellas",
   "footer.credit": "Ideado y producido por Sangsoon Kim · IroKAI Lab",
+  "footer.maker": "Planificación: 김상순",
+  "footer.contact": "Contacto",
   "footer.rights": "© 2026 IroKAI Lab · Página de muestra",
   "footer.photo": "Crédito de fotos · Unsplash License — datos de fotógrafos en README.md / images/credits.json",
   "footer.lang": "Idioma",
