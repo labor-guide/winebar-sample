@@ -1,8 +1,9 @@
 window.I18N = Object.assign(window.I18N || {}, {
 id: {
   "meta.title": "Dalbitjan — Lounge Bisnis Internasional · Interpretasi Langsung · Bottle Keep | Sampel Halaman Wine Bar",
-  "meta.desc": "Dalbitjan adalah halaman sampel wine bar dengan lounge bisnis internasional, interpretasi langsung, dan layanan simpan botol. Tersedia dalam 10 bahasa: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog, العربية.",
-  "notice": "Ini halaman sampel — nama tempat, alamat, menu, dan harga semuanya contoh.",
+  "meta.desc": "Dalbitjan adalah halaman sampel wine bar dengan lounge bisnis internasional, interpretasi langsung, dan layanan simpan botol. Tersedia dalam 16 bahasa: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog, العربية, Deutsch, Français, Português, Русский, हिन्दी, Türkçe.",
+  "notice": "Ini adalah halaman contoh",
+  "brand.tag": "Wine bar · Lounge bisnis",
 
   "nav.story": "Dalbitjan",
   "nav.lounge": "Lounge Bisnis",
@@ -36,7 +37,7 @@ id: {
   "story.p2t": "Lounge bisnis",
   "story.p2d": "Ruang privat yang tenang dan interpretasi langsung untuk percakapan penting.",
   "story.p3t": "Keramahan · Welcome",
-  "story.p3d": "Kami melayani dalam 10 bahasa, dan mengingat nama tamu saat pertama datang.",
+  "story.p3d": "Kami melayani dalam 16 bahasa, dan mengingat nama tamu saat pertama datang.",
 
   "lounge.label": "BUSINESS LOUNGE",
   "lounge.h2": "Malam yang melanjutkan bisnis Anda",
@@ -48,13 +49,13 @@ id: {
   "lounge.c1t": "Ruang privat",
   "lounge.c1d": "Ruang terpisah untuk 6–10 tamu dengan pintu tertutup. Layar berbagi dan papan tulis tersedia atas permintaan.",
   "lounge.c2t": "Interpretasi langsung",
-  "lounge.c2d": "Korea, Inggris, Jepang, Mandarin, Spanyol, dan lainnya — 10 bahasa. Tombol di bawah membuka aplikasi penerjemah seketika.",
+  "lounge.c2d": "Korea, Inggris, Jepang, Mandarin, Spanyol, dan lainnya — 16 bahasa. Tombol di bawah membuka aplikasi penerjemah seketika.",
   "lounge.c3t": "Sambutan internasional",
   "lounge.c3d": "Tamu dari Dubai dan mancanegara disambut dengan tata krama yang akrab dan penghargaan atas waktu.",
   "lounge.c4t": "Jam malam yang tenang",
   "lounge.c4d": "Pukul 18.00–21.00 pencahayaan dan volume diturunkan agar percakapan yang memimpin.",
   "lounge.sample": "Catatan sampel · ketentuan operasional adalah contoh",
-  "lounge.icT": "Bicara dalam 10 bahasa, sekarang",
+  "lounge.icT": "Bicara dalam 16 bahasa, sekarang",
   "lounge.icD": "Tombol penerjemah Dalbitjan terhubung ke aplikasi web interpretasi langsung karya Sangsoon Kim. Aplikasi ini menerjemahkan bahasa Korea, Mandarin, dan bahasa lain langsung di layar.",
   "lounge.icB": "Buka penerjemah langsung",
 

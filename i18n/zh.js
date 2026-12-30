@@ -1,8 +1,9 @@
 window.I18N = Object.assign(window.I18N || {}, {
 zh: {
   "meta.title": "月光杯 Dalbitjan — 外国人商务休息室 · 同声传译 · 存酒服务 | 葡萄酒吧 示例页",
-  "meta.desc": "月光杯是一个配有外国人商务休息室、同声传译和存酒服务的葡萄酒吧示例页面。提供 한국어、English、日本語、中文、Español、Tiếng Việt、ไทย、Bahasa Indonesia、Tagalog、العربية 共10种语言。",
-  "notice": "这是示例页面 — 店名、地址、菜单与价格均为示例。",
+  "meta.desc": "月光杯是一个配有外国人商务休息室、同声传译和存酒服务的葡萄酒吧示例页面。提供 한국어、English、日本語、中文、Español、Tiếng Việt、ไทย、Bahasa Indonesia、Tagalog、العربية、Deutsch、Français、Português、Русский、हिन्दी、Türkçe 共16种语言。",
+  "notice": "这是示例页面",
+  "brand.tag": "葡萄酒吧 · 商务休息室",
 
   "nav.story": "月光杯",
   "nav.lounge": "商务休息室",
@@ -36,7 +37,7 @@ zh: {
   "story.p2t": "商务休息室",
   "story.p2d": "安静的包间与同声传译，为重要的对话护航。",
   "story.p3t": "待客 · Welcome",
-  "story.p3d": "以10种语言指引，并记住初次到访客人的名字。",
+  "story.p3d": "以16种语言指引，并记住初次到访客人的名字。",
 
   "lounge.label": "BUSINESS LOUNGE",
   "lounge.h2": "让生意延续的夜晚",
@@ -48,13 +49,13 @@ zh: {
   "lounge.c1t": "包间",
   "lounge.c1d": "可容纳6–10位客人闭门交谈的独立空间，可提供投屏与白板。",
   "lounge.c2t": "实时同声传译",
-  "lounge.c2d": "韩语、英语、日语、中文、西班牙语等10种语言。点击下方按钮即可打开同声传译应用。",
+  "lounge.c2d": "韩语、英语、日语、中文、西班牙语等16种语言。点击下方按钮即可打开同声传译应用。",
   "lounge.c3t": "国际化接待",
   "lounge.c3d": "以来自迪拜等海外客人熟悉的礼仪与时间安排相迎。",
   "lounge.c4t": "安静的夜晚时光",
   "lounge.c4d": "傍晚6点至9点会调暗灯光、降低音量，让对话成为主角。",
   "lounge.sample": "示例说明 · 运营条件均为示例",
-  "lounge.icT": "现在，用10种语言对话",
+  "lounge.icT": "现在，用16种语言对话",
   "lounge.icD": "月光杯的同声传译按钮会打开金相顺女士制作的实时同声传译网页应用，可在屏幕上直接翻译韩语、中文等多种语言。",
   "lounge.icB": "打开同声传译",
 

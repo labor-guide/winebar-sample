@@ -6,11 +6,11 @@
 ## 바로 열기
 - `index.html` 을 브라우저로 열면 됩니다 (인터넷 없이 로컬 동작, 사진·폰트 모두 로컬 파일).
 - 언어는 상단 오른쪽 지구본 버튼(또는 맨 아래 언어 버튼)으로 바꿉니다. 기본 표시어는 **한국어**.
-- 주소 끝에 `?lang=en` 처럼 붙여 바로 특정 언어로 열 수 있습니다. (`ko, en, ja, zh, es, vi, th, id, tl, ar`)
+- 주소 끝에 `?lang=en` 처럼 붙여 바로 특정 언어로 열 수 있습니다. (`ko, en, ja, zh, es, vi, th, id, tl, ar, de, fr, pt, ru, hi, tr`)
 
 ## 구성 (위에서 아래로, 사진 중심)
-1. **샘플 고지 바** — "샘플 페이지입니다 — 매장 이름·주소·메뉴·가격은 모두 예시입니다."
-2. **헤더** — 달빛잔 로고, 메뉴 7개, 10개 언어 선택기, `동시통역` 버튼(새 창 → https://kimsangsoon.com/tongyeok/).
+1. **샘플 고지 바** — 맨 위 한 줄 "샘플 페이지입니다" (16개 언어 전환, 가게 이름·주소·메뉴·가격이 모두 예시임을 알리는 고지).
+2. **헤더** — 달빛잔 로고(옆에 작게 `와인바 · 비즈니스 라운지`, 16개 언어), 메뉴 7개, 16개 언어 선택기(데스크톱 4×4 그리드), `동시통역` 버튼(새 창 → https://kimsangsoon.com/tongyeok/).
 3. **Hero(첫 화면)** — 와인바 바 카운터 사진이 화면을 꽉 채우고, 그 위에 한 줄 태그라인
    `외국인 비즈니스 라운지 · 동시통역 · 보틀 키프`, 제목 "잔을 기울이는 자리, 비즈니스가 열리는 밤".
 4. **About(달빛잔)** — "술만 마시는 곳이 아닙니다" + 사진 3장 + 3기둥(와인 큐레이션 · 비즈니스 라운지 · 환대).
@@ -25,14 +25,14 @@
    `index.html` 안에 `GUEST WALL — 교체 구역` 주석으로 따로 떼어 두어 실제 방문 손님 이름으로 바꿔 끼우기 쉽게 했습니다.
 10. **Visit** — 주소·영업시간·예약·문의·단체 안내(모두 '준비 중/예시' 자리표시자), 지도 준비 중, 동시통역 버튼.
 11. **Footer** — 한 줄 태그라인, **기획 · 제작 김상순 · 이로운 코리아 AI (IroKAI Lab)**, © 2026 IroKAI Lab,
-    사진 출처(Unsplash 무료 라이선스), 언어 10개 버튼.
+    사진 출처(Unsplash 무료 라이선스), 언어 16개 버튼.
 12. **플로팅 '동시통역' 버튼** — 어느 위치에서든 새 창으로 https://kimsangsoon.com/tongyeok/ 열기.
 
-## 10개 언어
-한국어(ko) · English(en) · 日本語(ja) · 中文(zh, 간체) · Español(es) · Tiếng Việt(vi) · ไทย(th) · Bahasa Indonesia(id) · Tagalog(tl) · العربية(ar)
+## 16개 언어
+한국어(ko) · English(en) · 日本語(ja) · 中文(zh, 간체) · Español(es) · Tiếng Việt(vi) · ไทย(th) · Bahasa Indonesia(id) · Tagalog(tl) · العربية(ar) · Deutsch(de) · Français(fr) · Português(pt) · Русский(ru) · हिन्दी(hi) · Türkçe(tr)
 
-- 모든 문구(고지 바·메뉴·Hero·소개·라운지·메뉴 18종·갤러리 캡션·보틀 키프·손님의 벽·오시는 길·푸터·버튼·aria 라벨·문서 제목·메타 설명)가 전환됩니다. 번역 키 185개 × 10언어 = 1,850줄.
-- 번역 원본: `i18n/ko.js` … `i18n/ar.js`.
+- 모든 문구(고지 바·메뉴·Hero·소개·라운지·메뉴 18종·갤러리 캡션·보틀 키프·손님의 벽·오시는 길·푸터·버튼·aria 라벨·문서 제목·메타 설명)가 전환됩니다. 번역 키 186개 × 16언어 = 2,976줄.
+- 번역 원본: `i18n/ko.js` … `i18n/tr.js`.
 - **아랍어(RTL)**: 페이지 전체 방향은 LTR 그대로 두고, 문단 요소에만 `dir="rtl"`을 붙입니다(`html[lang="ar"]`에서 letter-spacing 제거, 아랍어 전용 폰트 적용). 레이아웃은 깨지지 않습니다.
 - 언어 선택은 `localStorage`에 기억됩니다.
 
@@ -99,8 +99,8 @@
 projects/winebar-sample/
 ├─ index.html          # 페이지 (한국어 기본 문구가 HTML에 박혀 있음)
 ├─ styles.css          # 디자인 (딥 와인·샴페인 골드, 반응형)
-├─ app.js              # 10개 언어 전환 · 메뉴 탭 · 라이트박스 · 모바일 메뉴
-├─ i18n/               # ko·en·ja·zh·es·vi·th·id·tl·ar.js (각 185키)
+├─ app.js              # 16개 언어 전환 · 메뉴 탭 · 라이트박스 · 모바일 메뉴
+├─ i18n/               # ko·en·ja·zh·es·vi·th·id·tl·ar·de·fr·pt·ru·hi·tr.js (각 186키)
 ├─ images/             # 사진 40장 + credits.json
 ├─ fonts/              # woff2 + fonts.css
 ├─ previews/           # PC(1280×800)·모바일(390×844) 스크린샷, 전체 페이지, 언어별 첫 화면
@@ -109,7 +109,7 @@ projects/winebar-sample/
 
 ## 검수 (2026-12-30, Playwright/Chromium)
 - PC 1280×800 · 모바일 390×844: 가로 넘침 없음(`scrollWidth == innerWidth`), 콘솔/페이지 오류 0, 깨진 사진 0.
-- 10개 언어 전부에서 빈 번역·키 누락 0, 문서 제목·`<html lang>` 전환 확인.
+- 16개 언어 전부에서 빈 번역·키 누락 0, 문서 제목·`<html lang>` 전환 확인.
 - 아랍어: `<html dir="ltr">` 유지, `dir="rtl"` 요소 157개, 가로 넘침 없음.
 - 스크린샷: `previews/desktop-1280x800.png`, `previews/mobile-390x844.png`, `previews/desktop-1280x800-full.jpg`, `previews/mobile-390x844-full.jpg`, `previews/languages-10-sheet.png`.
 

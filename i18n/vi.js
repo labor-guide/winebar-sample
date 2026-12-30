@@ -1,8 +1,9 @@
 window.I18N = Object.assign(window.I18N || {}, {
 vi: {
   "meta.title": "Dalbitjan — Lounge doanh nghiệp quốc tế · Phiên dịch đồng thời · Gửi rượu | Mẫu trang wine bar",
-  "meta.desc": "Dalbitjan là trang mẫu của một wine bar có lounge doanh nghiệp quốc tế, phiên dịch đồng thời và dịch vụ gửi rượu. Hỗ trợ 10 ngôn ngữ: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog, العربية.",
-  "notice": "Đây là trang mẫu — tên quán, địa chỉ, thực đơn và giá cả đều là ví dụ.",
+  "meta.desc": "Dalbitjan là trang mẫu của một wine bar có lounge doanh nghiệp quốc tế, phiên dịch đồng thời và dịch vụ gửi rượu. Hỗ trợ 16 ngôn ngữ: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog, العربية, Deutsch, Français, Português, Русский, हिन्दी, Türkçe.",
+  "notice": "Đây là trang mẫu",
+  "brand.tag": "Wine bar · Lounge doanh nghiệp",
 
   "nav.story": "Dalbitjan",
   "nav.lounge": "Lounge doanh nghiệp",
@@ -36,7 +37,7 @@ vi: {
   "story.p2t": "Lounge doanh nghiệp",
   "story.p2d": "Phòng riêng yên tĩnh và phiên dịch đồng thời cho những cuộc trò chuyện quan trọng.",
   "story.p3t": "Hiếu khách · Welcome",
-  "story.p3d": "Chúng tôi đón tiếp bằng 10 ngôn ngữ và nhớ tên khách ngay từ lần đầu.",
+  "story.p3d": "Chúng tôi đón tiếp bằng 16 ngôn ngữ và nhớ tên khách ngay từ lần đầu.",
 
   "lounge.label": "BUSINESS LOUNGE",
   "lounge.h2": "Buổi tối kéo dài công việc của bạn",
@@ -48,13 +49,13 @@ vi: {
   "lounge.c1t": "Phòng riêng",
   "lounge.c1d": "Không gian riêng cho 6–10 khách có thể đóng cửa trò chuyện. Có thể yêu cầu màn hình chia sẻ và bảng trắng.",
   "lounge.c2t": "Phiên dịch đồng thời",
-  "lounge.c2d": "Hàn, Anh, Nhật, Trung, Tây Ban Nha và hơn thế — 10 ngôn ngữ. Nút bên dưới mở ngay ứng dụng phiên dịch.",
+  "lounge.c2d": "Hàn, Anh, Nhật, Trung, Tây Ban Nha và hơn thế — 16 ngôn ngữ. Nút bên dưới mở ngay ứng dụng phiên dịch.",
   "lounge.c3t": "Đón tiếp quốc tế",
   "lounge.c3d": "Khách từ Dubai và khắp nơi được đón bằng nghi thức quen thuộc và sự trân trọng thời gian.",
   "lounge.c4t": "Giờ tối yên tĩnh",
   "lounge.c4d": "Từ 18:00 đến 21:00, ánh đèn và âm lượng được hạ thấp để cuộc trò chuyện dẫn dắt.",
   "lounge.sample": "Lưu ý mẫu · điều kiện vận hành chỉ là ví dụ",
-  "lounge.icT": "Trò chuyện bằng 10 ngôn ngữ ngay bây giờ",
+  "lounge.icT": "Trò chuyện bằng 16 ngôn ngữ ngay bây giờ",
   "lounge.icD": "Nút phiên dịch của Dalbitjan mở ứng dụng web phiên dịch đồng thời do Kim Sangsoon thực hiện. Ứng dụng dịch trực tiếp trên màn hình tiếng Hàn, tiếng Trung và nhiều ngôn ngữ khác.",
   "lounge.icB": "Mở phiên dịch trực tiếp",
 

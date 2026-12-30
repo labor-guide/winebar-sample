@@ -1,8 +1,9 @@
 window.I18N = Object.assign(window.I18N || {}, {
 en: {
   "meta.title": "Dalbitjan — International Business Lounge · Live Interpreting · Bottle Keep | Wine Bar Sample",
-  "meta.desc": "Dalbitjan is a sample wine bar page featuring an international business lounge, live interpreting and bottle keep. Available in 10 languages: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog, العربية.",
-  "notice": "This is a sample page — the venue name, address, menu and prices are all examples.",
+  "meta.desc": "Dalbitjan is a sample wine bar page featuring an international business lounge, live interpreting and bottle keep. Available in 16 languages: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog, العربية, Deutsch, Français, Português, Русский, हिन्दी, Türkçe.",
+  "notice": "This is a sample page",
+  "brand.tag": "Wine Bar · Business Lounge",
 
   "nav.story": "About",
   "nav.lounge": "Business Lounge",
@@ -36,7 +37,7 @@ en: {
   "story.p2t": "Business lounge",
   "story.p2d": "A quiet private room and live interpreting to support the conversations that matter.",
   "story.p3t": "Welcome",
-  "story.p3d": "We guide you in 10 languages, and remember first-time guests by name.",
+  "story.p3d": "We guide you in 16 languages, and remember first-time guests by name.",
 
   "lounge.label": "BUSINESS LOUNGE",
   "lounge.h2": "Evenings that extend your business",
@@ -48,13 +49,13 @@ en: {
   "lounge.c1t": "Private room",
   "lounge.c1d": "A separate room for 6–10 guests behind a closed door. Screen sharing and a whiteboard can be requested.",
   "lounge.c2t": "Live interpreting",
-  "lounge.c2d": "Korean, English, Japanese, Chinese, Spanish and more — 10 languages. The button below opens the interpreting app right away.",
+  "lounge.c2d": "Korean, English, Japanese, Chinese, Spanish and more — 16 languages. The button below opens the interpreting app right away.",
   "lounge.c3t": "International hospitality",
   "lounge.c3d": "Guests from Dubai and beyond are welcomed with familiar courtesy and a generous sense of time.",
   "lounge.c4t": "Quiet evening hours",
   "lounge.c4d": "From 6 to 9 pm the lighting and music are lowered so the conversation can lead.",
   "lounge.sample": "Sample notice · operating details are examples",
-  "lounge.icT": "Speak in 10 languages, right now",
+  "lounge.icT": "Speak in 16 languages, right now",
   "lounge.icD": "The interpreter button on this page opens the live interpreting web app built by Sangsoon Kim. It translates Korean, Chinese and other languages right on your screen.",
   "lounge.icB": "Open live interpreter",
 

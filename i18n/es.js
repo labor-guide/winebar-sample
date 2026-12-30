@@ -1,8 +1,9 @@
 window.I18N = Object.assign(window.I18N || {}, {
 es: {
   "meta.title": "Dalbitjan — Lounge de negocios internacional · Interpretación simultánea · Custodia de botellas | Muestra de vinobar",
-  "meta.desc": "Dalbitjan es una página de muestra de un vinobar con lounge de negocios internacional, interpretación simultánea y custodia de botellas. Disponible en 10 idiomas: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog y العربية.",
-  "notice": "Esta es una página de muestra: el nombre, la dirección, el menú y los precios son ejemplos.",
+  "meta.desc": "Dalbitjan es una página de muestra de un vinobar con lounge de negocios internacional, interpretación simultánea y custodia de botellas. Disponible en 16 idiomas: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog, العربية, Deutsch, Français, Português, Русский, हिन्दी y Türkçe.",
+  "notice": "Esta es una página de muestra",
+  "brand.tag": "Vinobar · Lounge de negocios",
 
   "nav.story": "Dalbitjan",
   "nav.lounge": "Lounge de negocios",
@@ -36,7 +37,7 @@ es: {
   "story.p2t": "Lounge de negocios",
   "story.p2d": "Una sala privada silenciosa e interpretación simultánea para las conversaciones importantes.",
   "story.p3t": "Hospitalidad · Welcome",
-  "story.p3d": "Le atendemos en 10 idiomas y recordamos el nombre de quien viene por primera vez.",
+  "story.p3d": "Le atendemos en 16 idiomas y recordamos el nombre de quien viene por primera vez.",
 
   "lounge.label": "BUSINESS LOUNGE",
   "lounge.h2": "Cenas que prolongan sus negocios",
@@ -48,13 +49,13 @@ es: {
   "lounge.c1t": "Sala privada",
   "lounge.c1d": "Un espacio independiente para 6–10 personas con la puerta cerrada. Se puede solicitar pantalla compartida y pizarra.",
   "lounge.c2t": "Interpretación simultánea",
-  "lounge.c2d": "Coreano, inglés, japonés, chino, español y más: 10 idiomas. El botón de abajo abre la app de interpretación al instante.",
+  "lounge.c2d": "Coreano, inglés, japonés, chino, español y más: 16 idiomas. El botón de abajo abre la app de interpretación al instante.",
   "lounge.c3t": "Atención internacional",
   "lounge.c3d": "Recibimos a los invitados de Dubái y de todo el mundo con una cortesía familiar y tiempo sin prisas.",
   "lounge.c4t": "Horas tranquilas",
   "lounge.c4d": "De 18:00 a 21:00 bajamos la luz y el volumen para que la conversación sea la protagonista.",
   "lounge.sample": "Aviso de muestra · las condiciones son ejemplos",
-  "lounge.icT": "Hable en 10 idiomas, ahora mismo",
+  "lounge.icT": "Hable en 16 idiomas, ahora mismo",
   "lounge.icD": "El botón de interpretación de esta página abre la app web de interpretación simultánea creada por Sangsoon Kim. Traduce coreano, chino y otros idiomas directamente en pantalla.",
   "lounge.icB": "Abrir intérprete en vivo",
 

@@ -1,8 +1,9 @@
 window.I18N = Object.assign(window.I18N || {}, {
 tl: {
   "meta.title": "Dalbitjan — International Business Lounge · Live Interpreting · Bottle Keep | Sample ng Wine Bar",
-  "meta.desc": "Ang Dalbitjan ay sample na pahina ng wine bar na may international business lounge, live interpreting, at bottle keep. Available sa 10 wika: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog, العربية.",
-  "notice": "Sample page lang ito — ang pangalan ng lugar, address, menu, at presyo ay mga halimbawa lamang.",
+  "meta.desc": "Ang Dalbitjan ay sample na pahina ng wine bar na may international business lounge, live interpreting, at bottle keep. Available sa 16 wika: 한국어, English, 日本語, 中文, Español, Tiếng Việt, ไทย, Bahasa Indonesia, Tagalog, العربية, Deutsch, Français, Português, Русский, हिन्दी, Türkçe.",
+  "notice": "Sample page lang ito",
+  "brand.tag": "Wine bar · Business lounge",
 
   "nav.story": "Dalbitjan",
   "nav.lounge": "Business Lounge",
@@ -36,7 +37,7 @@ tl: {
   "story.p2t": "Business lounge",
   "story.p2d": "Tahimik na pribadong kuwarto at live interpreting para sa mahahalagang usapan.",
   "story.p3t": "Pagtanggap · Welcome",
-  "story.p3d": "Inaasikaso ka namin sa 10 wika, at naaalala namin ang pangalan ng unang beses na panauhin.",
+  "story.p3d": "Inaasikaso ka namin sa 16 wika, at naaalala namin ang pangalan ng unang beses na panauhin.",
 
   "lounge.label": "BUSINESS LOUNGE",
   "lounge.h2": "Mga gabing nagpapatuloy ng negosyo mo",
@@ -48,13 +49,13 @@ tl: {
   "lounge.c1t": "Pribadong kuwarto",
   "lounge.c1d": "Hiwalay na silid para sa 6–10 panauhin na may saradong pinto. Maaaring humiling ng screen sharing at whiteboard.",
   "lounge.c2t": "Live interpreting",
-  "lounge.c2d": "Koreano, Ingles, Hapones, Tsino, Espanyol at iba pa — 10 wika. Agad na binubuksan ng button sa ibaba ang interpreting app.",
+  "lounge.c2d": "Koreano, Ingles, Hapones, Tsino, Espanyol at iba pa — 16 wika. Agad na binubuksan ng button sa ibaba ang interpreting app.",
   "lounge.c3t": "Internasyonal na pagtanggap",
   "lounge.c3d": "Malugod na tinatanggap ang mga panauhin mula Dubai at iba pang bansa gamit ang pamilyar na kagandahang-asal at paggalang sa oras.",
   "lounge.c4t": "Tahimik na oras sa gabi",
   "lounge.c4d": "Mula 18:00 hanggang 21:00, ibinababa ang ilaw at tunog para ang usapan ang manguna.",
   "lounge.sample": "Paunawa sa sample · mga halimbawa lang ang mga kondisyon",
-  "lounge.icT": "Mag-usap sa 10 wika, ngayon na",
+  "lounge.icT": "Mag-usap sa 16 wika, ngayon na",
   "lounge.icD": "Ang interpreter button ng Dalbitjan ay kumokonekta sa live interpreting web app na ginawa ni Sangsoon Kim. Isinasalin nito sa screen ang Koreano, Tsino, at iba pang wika.",
   "lounge.icB": "Buksan ang live interpreter",
 

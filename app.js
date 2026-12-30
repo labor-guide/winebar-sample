@@ -1,16 +1,17 @@
 /* ==========================================================================
    달빛잔 DALBITJAN — app.js
-   · 10개 언어 전환 (기본 한국어, 아랍어는 문단별 dir="rtl")
+   · 16개 언어 전환 (기본 한국어, 아랍어는 문단별 dir="rtl")
    · 메뉴 탭 · 갤러리 라이트박스 · 모바일 메뉴 · 헤더 스크롤
    ========================================================================== */
 (function () {
   'use strict';
 
-  var SUPPORTED = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'th', 'id', 'tl', 'ar'];
-  var HTML_LANG = { ko: 'ko', en: 'en', ja: 'ja', zh: 'zh-CN', es: 'es', vi: 'vi', th: 'th', id: 'id', tl: 'tl', ar: 'ar' };
+  var SUPPORTED = ['ko', 'en', 'ja', 'zh', 'es', 'vi', 'th', 'id', 'tl', 'ar', 'de', 'fr', 'pt', 'ru', 'hi', 'tr'];
+  var HTML_LANG = { ko: 'ko', en: 'en', ja: 'ja', zh: 'zh-CN', es: 'es', vi: 'vi', th: 'th', id: 'id', tl: 'tl', ar: 'ar', de: 'de', fr: 'fr', pt: 'pt', ru: 'ru', hi: 'hi', tr: 'tr' };
   var LANG_NAME = {
     ko: '한국어', en: 'English', ja: '日本語', zh: '中文', es: 'Español',
-    vi: 'Tiếng Việt', th: 'ไทย', id: 'Bahasa Indonesia', tl: 'Tagalog', ar: 'العربية'
+    vi: 'Tiếng Việt', th: 'ไทย', id: 'Bahasa Indonesia', tl: 'Tagalog', ar: 'العربية',
+    de: 'Deutsch', fr: 'Français', pt: 'Português', ru: 'Русский', hi: 'हिन्दी', tr: 'Türkçe'
   };
 
   var MENU = [
